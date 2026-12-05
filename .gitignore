@@ -17,6 +17,7 @@ Thumbs.db
 # Helm Packaging
 *.tgz
 .helm-packages/
+deploy/helm/charts/
 
 # Mise Local Configuration
 .mise.local.toml
